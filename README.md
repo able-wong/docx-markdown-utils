@@ -343,7 +343,12 @@ Images and raw HTML are also dropped when converting Markdown to DOCX in Node.js
 
 ## What's New
 
-### v0.9.0 (Latest)
+### v0.10.0 (Latest)
+
+- **🔒 Security**: Upgraded dependencies to resolve all known vulnerabilities (`npm audit` reports 0). Runtime: `node-html-parser` 9 (brings in patched `domutils` and `css-what`), `parse5` 8.1.1 and `dompurify` 3.5.2. Development only: `vite`, `cross-spawn`, `ws`, `jsdom` 29, `terser` and `minimatch`
+- No API changes
+
+### v0.9.0
 
 - **📦 Smaller Markdown to Word**: Built directly on `@m2d/core` with only the plugins it needs. `docx-markdown-utils/markdown-to-word` bundles to about 152 KB gzipped, down from 1.7 MB, and the whole package drops from 2.0 MB to 425 KB gzipped
 - **📦 Per-converter imports**: New subpaths `docx-markdown-utils/markdown-to-html`, `/word-to-markdown` and `/markdown-to-word`, plus `"sideEffects": false` so bundlers can drop unused converters. Existing imports are unchanged
